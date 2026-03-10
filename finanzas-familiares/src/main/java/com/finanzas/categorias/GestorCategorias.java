@@ -1,4 +1,4 @@
-package main.java.com.finanzas.modelo.categorias;
+package com.finanzas.categorias;
 
 import java.util.*;
 import java.util.stream.Collectors;

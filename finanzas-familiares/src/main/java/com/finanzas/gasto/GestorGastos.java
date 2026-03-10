@@ -1,10 +1,10 @@
-package main.java.com.finanzas.modelo.gasto;
+package com.finanzas.gasto;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import main.java.com.finanzas.modelo.Reportable;
+import com.finanzas.modelo.Reportable;
 
 public class GestorGastos implements Reportable {
 

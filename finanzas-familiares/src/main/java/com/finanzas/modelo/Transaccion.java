@@ -1,4 +1,4 @@
-package main.java.com.finanzas.modelo;
+package com.finanzas.modelo;
 
 import java.time.LocalDate;
 import java.util.UUID;

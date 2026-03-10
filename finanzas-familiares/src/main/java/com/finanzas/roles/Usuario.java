@@ -1,4 +1,4 @@
-package main.java.com.finanzas.modelo.roles;
+package com.finanzas.roles;
 
 import java.util.UUID;
 

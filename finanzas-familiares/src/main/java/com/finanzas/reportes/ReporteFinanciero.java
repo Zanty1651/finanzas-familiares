@@ -1,4 +1,4 @@
-package main.java.com.finanzas.modelo.reportes;
+package com.finanzas.reportes;
 
 import java.time.LocalDate;
 import java.time.Month;
@@ -11,9 +11,9 @@ import java.util.OptionalDouble;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import main.java.com.finanzas.modelo.Transaccion;
-import main.java.com.finanzas.modelo.gasto.GestorGastos;
-import main.java.com.finanzas.modelo.ingreso.GestorIngresos;
+import com.finanzas.gasto.GestorGastos;
+import com.finanzas.ingreso.GestorIngresos;
+import com.finanzas.modelo.Transaccion;
 
 public class ReporteFinanciero {
 

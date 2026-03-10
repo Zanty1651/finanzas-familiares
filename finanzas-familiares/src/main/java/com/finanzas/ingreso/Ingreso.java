@@ -1,9 +1,8 @@
-package main.java.com.finanzas.modelo.ingreso;
+package com.finanzas.ingreso;
 
+import com.finanzas.modelo.Transaccion;
+import com.finanzas.modelo.Validable;
 import java.time.LocalDate;
-
-import main.java.com.finanzas.modelo.Transaccion;
-import main.java.com.finanzas.modelo.Validable;
 
 public class Ingreso extends Transaccion implements Validable {
 

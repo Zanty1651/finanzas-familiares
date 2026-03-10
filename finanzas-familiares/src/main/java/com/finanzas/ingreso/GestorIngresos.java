@@ -1,10 +1,10 @@
-package main.java.com.finanzas.modelo.ingreso;
+package com.finanzas.ingreso;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import main.java.com.finanzas.modelo.Reportable;
+import com.finanzas.modelo.Reportable;
 
 public class GestorIngresos implements Reportable {
 
@@ -17,7 +17,7 @@ public class GestorIngresos implements Reportable {
         }
         ingresos.add(ingreso);
         System.out.printf("✅ Ingreso registrado: %s ($%.2f)%n",
-                ingreso.getDescripcion(), ingreso.getMonto());
+                ingreso.getDescripcion(), ingreso.getTipo());
     }
 
     public List<Ingreso> obtenerTodos() { return new ArrayList<>(ingresos); }

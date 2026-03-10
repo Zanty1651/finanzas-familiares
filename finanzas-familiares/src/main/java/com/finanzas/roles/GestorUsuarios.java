@@ -1,4 +1,4 @@
-package main.java.com.finanzas.modelo.roles;
+package com.finanzas.roles;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -13,7 +13,8 @@ public class GestorUsuarios {
     public void registrar(Usuario usuario) {
         if (usuario == null) return;
         usuarios.add(usuario);
-        System.out.printf("✅ Usuario registrado: %s (%s)%n", usuario.getNombre(), usuario.getRol());
+        System.out.printf("✅ Usuario registrado: %s (%s)%n",
+                usuario.getNombre(), usuario.getRol());
     }
 
     public boolean iniciarSesion(String id) {

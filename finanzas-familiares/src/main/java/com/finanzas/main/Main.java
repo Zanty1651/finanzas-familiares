@@ -1,17 +1,17 @@
-package main.java.com.finanzas.modelo.main;
+package com.finanzas.main;
 
 import java.time.LocalDate;
 
-import main.java.com.finanzas.modelo.categorias.GestorCategorias;
-import main.java.com.finanzas.modelo.gasto.Gasto;
-import main.java.com.finanzas.modelo.gasto.GestorGastos;
-import main.java.com.finanzas.modelo.ingreso.GestorIngresos;
-import main.java.com.finanzas.modelo.ingreso.Ingreso;
-import main.java.com.finanzas.modelo.reportes.ReporteFinanciero;
-import main.java.com.finanzas.modelo.roles.Administrador;
-import main.java.com.finanzas.modelo.roles.Consultor;
-import main.java.com.finanzas.modelo.roles.GestorUsuarios;
-import main.java.com.finanzas.modelo.roles.Usuario;
+import com.finanzas.categorias.GestorCategorias;
+import com.finanzas.gasto.Gasto;
+import com.finanzas.gasto.GestorGastos;
+import com.finanzas.ingreso.GestorIngresos;
+import com.finanzas.ingreso.Ingreso;
+import com.finanzas.reportes.ReporteFinanciero;
+import com.finanzas.roles.Administrador;
+import com.finanzas.roles.Consultor;
+import com.finanzas.roles.GestorUsuarios;
+import com.finanzas.roles.Usuario;
 
 public class Main {
 
@@ -69,7 +69,7 @@ public class Main {
 
         Gasto gastoGrande = new Gasto("Viaje internacional", 20_000_000,
                 LocalDate.now(), "Otros", Gasto.PrioridadGasto.ESENCIAL);
-        gestorGastos.agregar(gastoGrande); // Debe fallar por saldo insuficiente
+        gestorGastos.agregar(gastoGrande);
 
         gestorGastos.mostrarResumen();
 
@@ -84,7 +84,7 @@ public class Main {
             reporte.mostrarEstadisticas();
         }
 
-        // 6. CAMBIO DE SESIÓN A CONSULTOR
+        // 6. CAMBIO DE SESIÓN
         System.out.println("\n--- Cambio de sesión ---");
         gestorUsuarios.cerrarSesion();
         gestorUsuarios.iniciarSesion(hijo.getId());
